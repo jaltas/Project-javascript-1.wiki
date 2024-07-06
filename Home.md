@@ -1,1 +1,1 @@
-Welcome to themy weather app.I am learning process it's my first project started on 6/7/2024
+Welcome to my weather app.I am in learning process ,it's my first project started on 6/7/2024
